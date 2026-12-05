@@ -1,0 +1,43 @@
+:root {
+  --bg: #0f172a; --card-bg: #1e293b; --text: #f8fafc;
+  --primary: #3b82f6; --primary-hover: #2563eb; --accent: #10b981;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg); color: var(--text);
+  margin: 0; padding: 20px; display: flex; justify-content: center;
+}
+.container { width: 100%; max-width: 800px; }
+header { text-align: center; margin-bottom: 30px; }
+h1 { margin: 0; font-size: 2.5rem; color: var(--primary); }
+.card {
+  background: var(--card-bg); padding: 20px; border-radius: 12px;
+  margin-bottom: 20px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+.input-group { display: flex; gap: 10px; margin-bottom: 10px; }
+input {
+  flex: 1; padding: 10px; border-radius: 8px; border: 1px solid #475569;
+  background: #334155; color: white; font-size: 1rem;
+}
+button {
+  padding: 10px 20px; border: none; border-radius: 8px;
+  background: var(--primary); color: white; cursor: pointer; font-weight: bold;
+  transition: background 0.2s;
+}
+button:hover { background: var(--primary-hover); }
+.primary-btn { width: 100%; padding: 15px; font-size: 1.1rem; background: var(--accent); margin-top: 15px; }
+.primary-btn:hover { background: #059669; }
+.status-text { font-size: 0.9rem; color: #94a3b8; }
+.teams-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.team-tag {
+  background: #334155; padding: 5px 10px; border-radius: 20px;
+  display: flex; align-items: center; gap: 8px; font-size: 0.9rem;
+}
+.team-tag span { cursor: pointer; color: #ef4444; font-weight: bold; }
+.hidden { display: none; }
+.round { margin-bottom: 20px; background: #0f172a; padding: 15px; border-radius: 8px; }
+.match { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #334155; }
+.match:last-child { border-bottom: none; }
+.team-name { font-weight: bold; color: var(--text); }
+.vs { color: var(--primary); font-style: italic; font-weight: bold; }
+.bye { color: #94a3b8; font-style: italic; }

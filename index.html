@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Жеребьёвка турнира ⚽</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⚽ Tournament Pairing</h1>
+      <p>Генератор пар для кругового турнира</p>
+    </header>
+
+    <div class="card">
+      <h2>1. Настройка сервера</h2>
+      <div class="input-group">
+        <input type="text" id="serverUrl" placeholder="http://localhost:8000" />
+        <button id="saveUrlBtn">Сохранить</button>
+      </div>
+      <p id="status" class="status-text">Статус: не подключено</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Участники</h2>
+      <div class="input-group">
+        <input type="text" id="teamInput" placeholder="Введите название команды" />
+        <button id="addTeamBtn">Добавить</button>
+      </div>
+      <div id="teamsList" class="teams-list"></div>
+      <button id="generateBtn" class="primary-btn">Сгенерировать жеребьёвку 🎲</button>
+    </div>
+
+    <div id="results" class="results hidden">
+      <h2>Результаты жеребьёвки</h2>
+      <div id="roundsContainer"></div>
+    </div>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
